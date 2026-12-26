@@ -1,0 +1,38 @@
+[
+    {
+        "timestamp": "2026-10-01 19:12:57",
+        "finding_type": "category_increase",
+        "category": "Shopping",
+        "feedback": "useful"
+    },
+    {
+        "timestamp": "2026-10-01 19:13:07",
+        "finding_type": "category_increase",
+        "category": "Shopping",
+        "feedback": "useful"
+    },
+    {
+        "timestamp": "2026-10-01 19:56:46",
+        "finding_type": "category_increase",
+        "category": "Food",
+        "feedback": "useful"
+    },
+    {
+        "timestamp": "2026-10-03 13:07:09",
+        "finding_type": "category_increase",
+        "category": "Shopping",
+        "feedback": "useful"
+    },
+    {
+        "timestamp": "2026-11-03 18:49:31",
+        "finding_type": "category_increase",
+        "category": "Shopping",
+        "feedback": "useful"
+    },
+    {
+        "timestamp": "2026-11-04 12:49:37",
+        "finding_type": "category_increase",
+        "category": "Shopping",
+        "feedback": "useful"
+    }
+]
